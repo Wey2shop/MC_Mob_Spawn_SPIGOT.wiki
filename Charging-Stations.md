@@ -7,7 +7,7 @@ Picture this as a 3 dimentional structure.<BR>
 
 
 <BR>
-**Step 1 Layer 1**<BR><BR>
+**Step 1 Layer 1** <BR><BR>
 `{GRAVEL}{GRAVEL}{GRAVEL} `<BR>
 `{GRAVEL}{GRAVEL}{GRAVEL}`<BR>
 `{GRAVEL}{GRAVEL}{GRAVEL}`<BR>
@@ -15,11 +15,11 @@ Picture this as a 3 dimentional structure.<BR>
 `{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR>
 `{Lightning_Rod}{Quatrz_block}{Lightning_Rod}`<BR>
 `{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR>
-**Step 3 Layer 3**<BR><BR>
+**Step 3 Layer 3** <BR><BR>
 `{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR>
 `{Lightning_Rod}{Quatrz_block}{Lightning_Rod}`<BR>
 `{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR>
-**Step 4 Layer 4**<BR><BR>
+**Step 4 Layer 4** <BR><BR>
 `{Daylight_detector}{Daylight_detector}{Daylight_detector}`<BR>
 `{Daylight_detector}{REDSTONE_LAMP}{Daylight_detector}`<BR>
 `{Daylight_detector}{Daylight_detector}{Daylight_detector}`<BR>
