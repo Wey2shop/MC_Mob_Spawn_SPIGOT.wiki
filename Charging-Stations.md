@@ -7,22 +7,26 @@ Picture this as a 3 dimentional structure.<BR>
 
 
 <BR>
-**Step 1 Layer 1** <BR><BR>
+***>Step 1 Layer 1
+<BR>
 `{GRAVEL}{GRAVEL}{GRAVEL} `<BR>
 `{GRAVEL}{GRAVEL}{GRAVEL}`<BR>
-`{GRAVEL}{GRAVEL}{GRAVEL}`<BR>
-**Step 2 Layer 2**<BR><BR>
+`{GRAVEL}{GRAVEL}{GRAVEL}`<BR><BR>
+***>Step 2 Layer 2
+<BR>
 `{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR>
 `{Lightning_Rod}{Quatrz_block}{Lightning_Rod}`<BR>
-`{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR>
-**Step 3 Layer 3** <BR><BR>
+`{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR><BR>
+***>Step 3 Layer 3
+<BR>
 `{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR>
 `{Lightning_Rod}{Quatrz_block}{Lightning_Rod}`<BR>
-`{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR>
-**Step 4 Layer 4** <BR><BR>
+`{Lightning_Rod}{Lightning_Rod}{Lightning_Rod}`<BR><BR>
+***>Step 4 Layer 4
+<BR>
 `{Daylight_detector}{Daylight_detector}{Daylight_detector}`<BR>
 `{Daylight_detector}{REDSTONE_LAMP}{Daylight_detector}`<BR>
-`{Daylight_detector}{Daylight_detector}{Daylight_detector}`<BR>
+`{Daylight_detector}{Daylight_detector}{Daylight_detector}`<BR><BR>
 
 Then you just stand on the Redstone Block whilst holding a Redstone torch in your hand and your Battery power Will begin to recharge.
 <BR>
