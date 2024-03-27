@@ -1,5 +1,3 @@
-=head3 New mobs update
-
 
 =head2 Husk scavenger
 
