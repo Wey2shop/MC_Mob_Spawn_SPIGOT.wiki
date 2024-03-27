@@ -3,7 +3,9 @@
 
 You can Foillow this Guide to build one. 
 Picture this as a 3 dimentional structure.<BR>
-![image](https://github.com/Wey2shop/MC-SERVER-WIKI/assets/51450618/14878676-b900-4a6c-a9b4-38b59075da8d)
+![mb](https://github.com/Wey2shop/MC_Mob_Spawn_SPIGOT/assets/51450618/c8c6845b-9048-4a34-bd62-d48934907c2d)
+
+
 <BR>
 **Step 1 Layer 1**<BR><BR>
 `{GRAVEL}{GRAVEL}{GRAVEL} `<BR>
@@ -25,13 +27,17 @@ Picture this as a 3 dimentional structure.<BR>
 Then you just stand on the Redstone Block whilst holding a Redstone torch in your hand and your Battery power Will begin to recharge.
 <BR>
 
+
+
 ###UPDATE: <BR>
 I think this image is self explanatory, Same structure Diffrent core Differnt Charge rate
-![image](https://github.com/Wey2shop/MC-SERVER-WIKI/assets/51450618/2f47f6be-7d6b-4226-88b0-fff048615c8b)
+![mn](https://github.com/Wey2shop/MC_Mob_Spawn_SPIGOT/assets/51450618/e60bc356-4a3f-4dca-946b-bad093b08c97)
 <BR>
 You Could Even Embed it in the ground.
+<BR>
 <LINE>
-![image](https://github.com/Wey2shop/MC-SERVER-WIKI/assets/51450618/8b15ff2e-4ec1-4055-8a72-305cc7d71ce0)
+![nh](https://github.com/Wey2shop/MC_Mob_Spawn_SPIGOT/assets/51450618/8a147c36-70f5-4661-90b9-a4e21b537b5d)
+
 <BR>
 
 
